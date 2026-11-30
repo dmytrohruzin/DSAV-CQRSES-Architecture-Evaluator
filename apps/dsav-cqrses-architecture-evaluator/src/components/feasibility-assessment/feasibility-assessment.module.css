@@ -287,14 +287,6 @@
   gap: var(--space-1);
 }
 
-.fieldLabel {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--color-text-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
 .migrationCostInput {
   max-width: 240px;
   padding: var(--space-2) var(--space-3);
@@ -346,9 +338,5 @@
     flex-direction: row;
     align-items: center;
     gap: var(--space-3);
-  }
-
-  .migrationCostRow .fieldLabel {
-    margin-bottom: 0;
   }
 }

@@ -671,7 +671,7 @@ const en: Translations = {
     edgeMigrationTimeColumn: 'Time (mo)',
     edgeMigrationTimeHint: 'Set on one edge — others scale by effort',
 
-    feasibilityMigrationDuration: 'Migration duration',
+    feasibilityMigrationDuration: 'Migration duration {months} months',
     feasibilityInstantaneousFallback: 'Migration time not set — payback is computed as if migration is instantaneous.',
 
     feasibilityBreakdownTitle: 'Step-by-step cost comparison',
@@ -1015,7 +1015,7 @@ const ua: Translations = {
     edgeMigrationTimeColumn: 'Час (міс)',
     edgeMigrationTimeHint: 'Заповніть для одного ребра — решта обчислюється з effort',
 
-    feasibilityMigrationDuration: 'Тривалість міграції',
+    feasibilityMigrationDuration: 'Тривалість міграції {months} місяців',
     feasibilityInstantaneousFallback: 'Час міграції не заданий — окупність розрахована як для миттєвої міграції.',
 
     feasibilityBreakdownTitle: 'Покрокове порівняння витрат',

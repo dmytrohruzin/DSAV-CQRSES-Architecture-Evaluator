@@ -206,10 +206,9 @@ export function FeasibilityAssessment({ source, target, paths }: FeasibilityAsse
               </table>
             </div>
 
-            <div className={styles.durationRow}>
-              <span className={styles.fieldLabel}>{t('tab3.feasibilityMigrationDuration')}</span>
-              <span className={styles.durationValue}>{formatMonths(result.migrationDurationMonths)}</span>
-            </div>
+            <output className={styles.payback}>
+              {t('tab3.feasibilityMigrationDuration').replace('{months}', formatMonths(result.migrationDurationMonths))}
+            </output>
 
             <output className={`${styles.payback} ${result.paybackMonths === null ? styles.paybackNegative : ''}`}>
               {paybackText}
